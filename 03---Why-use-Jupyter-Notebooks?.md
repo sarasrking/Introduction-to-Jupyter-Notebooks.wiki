@@ -4,4 +4,4 @@ It is important to highlight that there are always going to be different tools a
 
 Another one of the big benefits is that Jupyter Notebooks can connect to remote datasets, meaning you can explore and interrogate large datasets without having to download them. This can save a lot of time. 
 
-The last thing to make clear is that Jupyter lets you combine text, images, and live code within a single web page. So not only can you read about collections data, you can download it, analyse it, and visualise it – all within your browser! 
+The last thing to make clear is that "Jupyter lets you combine text, images, and live code within a single web page. So not only can you read about collections data, you can download it, analyse it, and visualise it – all within your browser!" - [OZ GLAM Workbench](https://nbviewer.jupyter.org/github/wragge/ozglam-workbench/blob/master/2-Using-these-notebooks.ipynb) (@wragge) 
